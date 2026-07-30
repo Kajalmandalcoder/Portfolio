@@ -82,7 +82,7 @@
 
             <div class="card">
 
-            <img src="images/kajal.jpg" alt="Kajal" class="profile">
+            <img src="kajal.jpeg" alt="Kajal" class="profile">
 
             <h3>Software Developer</h3>
 
@@ -255,7 +255,7 @@
 
             <div class="project-card">
 
-                <img src="images/eventhub.png" alt="EventHub">
+                <img src="event.png" alt="EventHub">
 
                 <div class="project-content">
 
@@ -276,7 +276,7 @@
 
                     <div class="project-btn">
 
-                        <a href="YOUR_GITHUB_LINK" target="_blank">GitHub</a>
+                        <a href="https://github.com/Kajalmandalcoder/Eventhub.git" target="_blank">GitHub</a>
 
                         <a href="#" target="_blank">Live Demo</a>
 
@@ -292,7 +292,7 @@
 
             <div class="project-card">
 
-                <img src="images/hospital.png" alt="Hospital">
+                <img src="hospital.png" alt="Hospital">
 
                 <div class="project-content">
 
@@ -313,7 +313,7 @@
 
                     <div class="project-btn">
 
-                        <a href="#">GitHub</a>
+                        <a href="https://github.com/Kajalmandalcoder/hospital_Appointment.git">GitHub</a>
 
                         <a href="#">Coming Soon</a>
 
@@ -435,87 +435,43 @@
 
     </section>
     <!--================ CONTACT ================-->
+<section id="contact">
+    <div class="container">
 
-<section id="contact" class="contact">
+        <h2>Get In Touch</h2>
 
-    <h2 class="section-title">
-        Get In <span>Touch</span>
-    </h2>
+        <p class="contact-text">
+            Looking for a passionate <span>Software Developer Intern</span>?<br>
+            Let's connect and discuss how I can contribute to your team.
+        </p>
 
-    <p class="contact-text">
-        I'm always open to internship opportunities and exciting projects.
-        Feel free to connect with me.
-    </p>
+        <form id="contact-form" class="contact-form">
 
-    <div class="contact-container">
+            <input
+                type="text"
+                name="from_name"
+                placeholder="Your Name"
+                required>
 
-        <!-- Left -->
+            <input
+                type="email"
+                name="from_email"
+                placeholder="Your Email"
+                required>
 
-        <div class="contact-info">
+            <textarea
+                name="message"
+                rows="7"
+                placeholder="Write your message here..."
+                required></textarea>
 
-            <h3>Contact Information</h3>
+            <button type="submit">
+                Send Message
+            </button>
 
-            <p>
-                Feel free to contact me through any of these platforms.
-            </p>
-
-            <div class="info-box">
-                <h4>📧 Email</h4>
-                <a href="mailto:yourmail@gmail.com">yourmail@gmail.com</a>
-            </div>
-
-            <div class="info-box">
-                <h4>🐙 GitHub</h4>
-                <a href="https://github.com/Kajalmandalcoder" target="_blank">
-                    github.com/YOUR_USERNAME
-                </a>
-            </div>
-
-            <div class="info-box">
-                <h4>💼 LinkedIn</h4>
-                <a href="https://www.linkedin.com/in/kajal-mandal-4904b832a" target="_blank">
-                    linkedin.com/in/YOUR_USERNAME
-                </a>
-            </div>
-
-            <div class="info-box">
-                <h4>💻 LeetCode</h4>
-                <a href="hhttps://leetcode.com/u/mandal2005/" target="_blank">
-                    leetcode.com/u/YOUR_USERNAME
-                </a>
-            </div>
-
-        </div>
-
-    <!-- Right -->
-
-        <div class="contact-form">
-
-            <!-- Replace yourmail@gmail.com with your email -->
-
-            <form action="https://formsubmit.co/yourmail@gmail.com" method="POST">
-
-                <input type="text" name="name" placeholder="Your Name" required>
-
-                <input type="email" name="email" placeholder="Your Email" required>
-
-                <textarea
-                    name="message"
-                    rows="6"
-                    placeholder="Your Message"
-                    required>
-                </textarea>
-
-                <button type="submit">
-                    Send Message
-                </button>
-
-            </form>
-
-        </div>
+        </form>
 
     </div>
-
 </section>
 
 <!--================ FOOTER ================-->
@@ -529,7 +485,8 @@
     </p>
 
 </footer>
-   
+ <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="script.js"></script>  
             
 
 </body>
